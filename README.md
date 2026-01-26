@@ -1,2 +1,2 @@
 # circuit-breaker
-a soft implementation of circuit breaker
+developed this quick cli game to understand circuit breaker pattern and usage in real world applications.
